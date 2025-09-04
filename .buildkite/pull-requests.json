@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    {
+      "enabled": true,
+      "pipeline_slug": "markv-pr-bot-testing",
+      "allow_org_users": true,
+      "allowed_repo_permissions": [
+        "admin",
+        "write"
+      ],
+      "allowed_list": ["elastic-renovate-prod[bot]"],
+      "set_commit_status": false,
+      "build_on_commit": true,
+      "build_on_comment": true,
+      "cancel_intermediate_builds": true,
+      "cancel_intermediate_builds_on_comment": false,
+      "retrigger_label_regex": "v[0-9]+\\.[0-9]+\\.[0-9]+",
+      "skip_duplicate_builds": true
+    }
+  ]
+}
