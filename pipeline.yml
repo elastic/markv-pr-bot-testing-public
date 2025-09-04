@@ -1,5 +1,5 @@
 steps:
-  label: 'hello-world'
-  command: 'echo "Hello World"'
-  agents:
-    useVault: false
+  - label: 'hello-world'
+    command: 'echo "Hello World"'
+    agents:
+      useVault: false
